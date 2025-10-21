@@ -1,0 +1,68 @@
+{
+    "intro" : {
+        "name" : "Roshan Hari P"
+    },
+    "about" : [
+        "Hi! I'm Roshan Hari P, a Backend Developer and AI/ML Engineer. I love building intelligent systems and scalable solutions for the internet. My journey in backend and AI/ML development began in 2021 when I started exploring ways to integrate my digital concept arts with technology.",
+        "While experimenting with online platforms, I discovered my passion for backend development and machine learning. Crafting efficient systems and smart algorithms has taught me the art of blending creativity with technical precision.",
+        "My focus now is on developing robust backend architectures and AI-driven solutions. I enjoy coding from scratch, optimizing performance, and bringing innovative ideas to life through data and technology."
+    ],
+    
+    "skills" : [
+        ["java", "./src/png/java.png"],
+        ["python", "./src/png/python.png"],
+        ["JS", "./src/png/jslogo.png"],
+        ["Spring Boot", "./src/springboot.png"],
+        ["Tailwind", "./src/png/tailwind.png"],
+        ["React Js", "./src/png/reactlogo.png"],
+        ["Next Js", "./src/png/nextlogo.png"],
+        ["Node Js", "./src/png/node.png"],
+        ["Nest Js", "./src/png/nestjs.png"],
+        ["Github", "./src/png/gitlogo.png"],
+        ["Tensorflow", "./src/png/tensorflow.png"],
+        ["PyTorch", "./src/png/pytorch.png"],
+        ["C", "./src/png/clogo.png"],
+        ["AWS", "./src/png/aws.png"],
+        ["DevOps", "./src/png/devops-removebg-preview.png"],
+        ["MySQL", "./src/png/mysql-removebg-preview.png"],
+        ["PostgreSQL", "./src/png/postgresql-removebg-preview.png"]
+    ],
+    "project"  : [
+        {
+            "name" : "TransGAN",
+            "description": "The Unified Framework Text to Image and Image to Text Generation using Transformer and GANs",
+            "source" : "src/png/transgan.png",
+            "logo" : "src/png/transgan_logo.png"
+        },
+        {
+            "name" : "Multi Factor Auth System",
+            "description": "The Multi role authentication system using oauth2, redis, passport, handling refersh token, session, java web token, deployment management using aws server",
+            "source" : "src/webp/stopscams-preview.webp",
+            "logo" : "src/ico/stopscams-favicon.ico"
+        },
+        {
+            "name" : "Kerala Rainfall Forecasting System",
+            "description": "Forecasting the Rainfall 2025- 2028 with accuracy of 89% using Facebook prophet, the data preprocessed by pandas and text transformer, highly applied regressor to forecast based on multi event",
+            "source" : "src/png/kwa.png",
+            "logo" : "src/png/kwa.png"
+        },
+        {
+            "name" : "Neural Network from Scratch",
+            "description": "Using Statistics and Mathematical Expression build the neural network which handle digit image recognition ",
+            "source" : "src/png/nn_preview.png",
+            "logo" : "src/png/nn.png"
+        },
+        {
+            "name" : "FFA-NET Video Dehazing",
+            "description": "Using FFA-Net transformer and Dehaze Former models to indetify the haze from the frame and remove it and merge it by 30fps video, accuracy about 76%",
+            "source" : "src/png/haze.png",
+            "logo" : "src/webp/pexelicon-favicon.webp"
+        },
+        {
+            "name" : "Credit Card Fraud System",
+            "description": "The Dataset used for fraud detection is encrypted, preprocess the data by PowerBi, and Tableau, Handling Missing Value, Build UnBalance Dataset models considering F1 -score such as Shallow NN, SVM, Gradient Boosting, Random Forest",
+            "source" : "src/png/ccfd.png",
+            "logo" : "src/webp/lunetra-favicon.webp"
+        }
+    ]
+}
